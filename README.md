@@ -18,7 +18,7 @@ The dashboard provides meaningful business insights through KPI cards, charts, a
 
 📈 Dashboard Preview
 
-![Superstore Sales Analysis Dashboard](Screenshots/superstore-dashboard.png)
+![Superstore Sales Analysis Dashboard](Superstore-Sales-Analysis screenshot.png)
 
  📊 Key Performance Indicators (KPIs)
 
